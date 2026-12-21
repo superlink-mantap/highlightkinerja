@@ -399,6 +399,13 @@
               "passwordHash": "c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646"
             },
             {
+              "name": "MONITORING BACKUP CCTV",
+              "href": "https://monitoringbackupcctv-kpk.vercel.app/",
+              "icon": "link",
+              "visible": true,
+              "locked": false
+            },
+            {
               "name": "INTERNET / INTRANET",
               "href": "https://docs.google.com/spreadsheets/d/1h5wFmTYUJyhqACxGujeuALZxcn-QrEN32a5bcaBtlmE/edit?usp=drive_link",
               "icon": "link",
@@ -413,13 +420,6 @@
               "visible": true,
               "locked": true,
               "passwordHash": "c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646"
-            },
-            {
-              "name": "MONITORING BACKUP CCTV",
-              "href": "https://monitoringbackupcctv-kpk.vercel.app/",
-              "icon": "link",
-              "visible": true,
-              "locked": false
             }
           ]
         }

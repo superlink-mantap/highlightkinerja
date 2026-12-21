@@ -322,6 +322,13 @@
           "locked": false,
           "subItems": [
             {
+              "name": "MONITORING BACKUP CCTV",
+              "href": "https://monitoringbackupcctv-kpk.vercel.app/",
+              "icon": "link",
+              "visible": true,
+              "locked": false
+            },
+            {
               "name": "IT  TASK LIST",
               "href": "https://monitoring-it-mu.vercel.app/",
               "icon": "link",
@@ -331,13 +338,6 @@
             {
               "name": "IT HEALTH CHECK ENDPOINT",
               "href": "https://bri2-my.sharepoint.com/:f:/g/personal/00154182_hq_bri_co_id/IgB-KntmUG6IR6R9ga1nyNDrAYTpI5f2a0X52W6nis17XpE?e=URgDnZ",
-              "icon": "link",
-              "visible": true,
-              "locked": false
-            },
-            {
-              "name": "MONITORING BACKUP CCTV",
-              "href": "https://monitoringbackupcctv-kpk.vercel.app/",
               "icon": "link",
               "visible": true,
               "locked": false

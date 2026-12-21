@@ -336,6 +336,13 @@
               "locked": false
             },
             {
+              "name": "MONITORING BACKUP CCTV",
+              "href": "https://monitoringbackupcctv-kpk.vercel.app/",
+              "icon": "link",
+              "visible": true,
+              "locked": false
+            },
+            {
               "name": "FORM REPORT EDC NOP",
               "href": "https://forms.gle/mF1DfcdUcMs4oa4P6",
               "icon": "link",
@@ -349,13 +356,6 @@
               "visible": true,
               "locked": true,
               "passwordHash": "c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646"
-            },
-            {
-              "name": "MONITORING BACKUP CCTV",
-              "href": "https://monitoringbackupcctv-kpk.vercel.app/",
-              "icon": "link",
-              "visible": true,
-              "locked": false
             },
             {
               "name": "DAILY ACTIVITY IT",

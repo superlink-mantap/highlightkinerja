@@ -306,6 +306,14 @@
           "subItems": []
         },
         {
+          "name": "Master Generator",
+          "href": "https://superlink-mantap.github.io/generator/",
+          "icon": "setting",
+          "visible": true,
+          "locked": false,
+          "subItems": []
+        },
+        {
           "name": "Data Bulanan",
           "href": "https://drive.google.com/drive/folders/1DcOxCbQ93uQyWIQ1Y7qmh_7RFkX_OKQz?usp=drive_link",
           "icon": "link",
@@ -422,14 +430,6 @@
               "passwordHash": "c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646"
             }
           ]
-        },
-        {
-          "name": "Master Generator",
-          "href": "https://superlink-mantap.github.io/generator/",
-          "icon": "setting",
-          "visible": true,
-          "locked": false,
-          "subItems": []
         }
       ]
     }

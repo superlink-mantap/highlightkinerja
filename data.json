@@ -280,17 +280,17 @@
       "color": "blue",
       "items": [
         {
-          "name": "Master Generator",
-          "href": "https://superlink-mantap.github.io/generator/",
-          "icon": "setting",
+          "name": "Tools",
+          "href": "https://superlink-mantap.github.io/mastermamm/",
+          "icon": "link",
           "visible": true,
           "locked": false,
           "subItems": []
         },
         {
-          "name": "Tools",
-          "href": "https://superlink-mantap.github.io/mastermamm/",
-          "icon": "link",
+          "name": "Master Generator",
+          "href": "https://superlink-mantap.github.io/generator/",
+          "icon": "setting",
           "visible": true,
           "locked": false,
           "subItems": []

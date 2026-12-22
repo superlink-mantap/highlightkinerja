@@ -280,15 +280,6 @@
       "color": "blue",
       "items": [
         {
-          "name": "Master Data",
-          "href": "https://drive.google.com/drive/folders/1ez27etbFK3W716A5u8cARZgLrLIDfvYC?usp=sharing",
-          "icon": "link",
-          "visible": true,
-          "locked": true,
-          "passwordHash": "c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646",
-          "subItems": []
-        },
-        {
           "name": "Master Generator",
           "href": "https://superlink-mantap.github.io/generator/",
           "icon": "setting",
@@ -302,6 +293,15 @@
           "icon": "link",
           "visible": true,
           "locked": false,
+          "subItems": []
+        },
+        {
+          "name": "Master Data",
+          "href": "https://drive.google.com/drive/folders/1ez27etbFK3W716A5u8cARZgLrLIDfvYC?usp=sharing",
+          "icon": "link",
+          "visible": true,
+          "locked": true,
+          "passwordHash": "c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646",
           "subItems": []
         },
         {

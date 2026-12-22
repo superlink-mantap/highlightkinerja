@@ -290,7 +290,7 @@
         {
           "name": "Master Generator",
           "href": "https://superlink-mantap.github.io/generator/",
-          "icon": "ti-settings",
+          "icon": "settings",
           "visible": true,
           "locked": false,
           "subItems": []
